@@ -6,6 +6,17 @@
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Go Version](https://img.shields.io/badge/Go-1.24+-00ADD8?logo=go)](https://golang.org)
 
+## 合作伙伴
+
+![IPWO住宅代理](IPWO.png)
+
+IPWO住宅代理 为 AI 开发者和自动化业务提供住宅代理 IP 服务，覆盖 195+ 国家和地区，拥有 9000 万+ 住宅 IP 资源。  
+支持 HTTP(S)、SOCKS5 协议，可应用于 API 请求、浏览器自动化、跨区域访问及网络环境测试。静态住宅代理低至9.9元/月/条，动态住宅代理支持2GB免费测试。优惠码：0200
+
+注册地址：<https://www.ipwo.net/?ref=GitHubbusiness2api>
+
+---
+
 ## ✨ 功能特性
 
 | 功能 | 描述 |
